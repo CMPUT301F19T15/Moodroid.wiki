@@ -32,3 +32,6 @@ This allows the design implementation to only know about how to talk with servic
 - **model**: a concrete construct of an object in firestore
 - **repository**: an implementation of C(reate)R(ead)U(pdate)D(elete) against some sort of persistent storage, in our case most likely Firestore
 - **service**: a concrete implementation of business logic to be utilized by the controllers/views/fragments/activities in our application
+
+
+### License
