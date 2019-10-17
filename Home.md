@@ -1,1 +1,1 @@
-Welcome to the Moodroid wiki!
+# Welcome to the Moodroid wiki!
