@@ -1,2 +1,1 @@
-# User Interface Mockups
-StoryBoard Screen Descriptions
+## StoryBoard Screen Descriptions
