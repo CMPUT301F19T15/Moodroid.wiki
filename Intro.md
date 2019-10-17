@@ -34,4 +34,5 @@ This allows the design implementation to only know about how to talk with servic
 - **service**: a concrete implementation of business logic to be utilized by the controllers/views/fragments/activities in our application
 
 
-### License
+## License
+This repository is licensed under the MIT License
