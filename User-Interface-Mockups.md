@@ -1,1 +1,0 @@
-## StoryBoard Screen Descriptions
