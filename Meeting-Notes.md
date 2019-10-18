@@ -17,5 +17,6 @@
 
 ## October 15 - 21
 - Application Architecture finished our initial application layout and UML diagrams for our application and also started building our Interfaces for our classes in preparation for our first sprint.
-_DESIGN PEOPLE DISCUSS WHAT YOU DID HERE_
+
+- UI Activities and mockups we’re split after our meeting so the rest of us could finish it individually. Once each screen was made, the descriptions were added by Bryce and Alex, and Aaron did the use case flow.
 
