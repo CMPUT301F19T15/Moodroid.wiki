@@ -2,6 +2,10 @@
 
 An app to log and view other peoples moods. 
 
+## Project Management
+
+Our Trello Board: https://trello.com/b/nWFYZP5Y/cmput-301
+
 ## Initial Startup
 
 1. ensure you setup a macro to automatically format on save: https://freakycoder.com/android-studio-tips-tricks-3-save-format-the-code-e8ea291fa84f
