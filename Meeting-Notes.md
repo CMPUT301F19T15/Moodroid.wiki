@@ -12,11 +12,11 @@
   - application design (Flows + Mock ups)
      - Aaron
      - Bryce
-     - Alex
+     - Zijian
 
 
 ## October 15 - 21
 - Application Architecture finished our initial application layout and UML diagrams for our application and also started building our Interfaces for our classes in preparation for our first sprint.
 
-- UI Activities and mockups we’re split after our meeting so the rest of us could finish it individually. Once each screen was made, the descriptions were added by Bryce and Alex, and Aaron did the use case flow.
+- UI Activities and mockups we’re split after our meeting so the rest of us could finish it individually. Once each screen was made, the descriptions were added by Bryce and Zijian, and Aaron did the use case flow.
 
