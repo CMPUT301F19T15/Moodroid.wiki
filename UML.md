@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301F19T15/Moodroid/blob/initial-architecture/Doc/uml.png?raw=true)
+![UML diagram](https://github.com/CMPUT301F19T15/Moodroid/blob/master/Doc/uml.png)
