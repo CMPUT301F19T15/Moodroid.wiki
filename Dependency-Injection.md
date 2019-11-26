@@ -5,12 +5,12 @@ To use services inside Activities/Fragments you need to do the following.
 
 Lets say we created a new activity/fragment `ViewFriends`
 
-1. Add your inject(ClassName className) entry into the di/ServiceComponent.java file:
+1. Add your inject(ClassName className) entry into the `di/ServiceComponent.java` file:
 ```java
     void inject(ViewFriends viewFriends);
 ```
 
-2. In your `onCreate()` method, ensure you inject from the DI source:
+2. In your `onCreate()` method in the activity, ensure you inject from the DI source before you call any injected variables:
 ```java
     protected void onCreate(Bundle savedStateBundle) {
         super.onCreate(savedStateBundle);
