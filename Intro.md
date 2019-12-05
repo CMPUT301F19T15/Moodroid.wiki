@@ -1,6 +1,6 @@
 # Moodroid
 
-An app to log and view other peoples moods. 
+An app to log and view other people's moods. 
 
 ## Project Management
 
